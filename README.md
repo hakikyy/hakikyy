@@ -67,7 +67,7 @@ fun_fact: I turn caffeine ☕ into clean code
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hakikyy&theme=github-dark&hide_border=true&area=true&bg_color=0d1117" />
+<!-- <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hakikyy&theme=github-dark&hide_border=true&area=true&bg_color=0d1117" /> -->
 
 </div>
 
