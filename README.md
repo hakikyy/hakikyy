@@ -73,16 +73,6 @@ fun_fact: I turn caffeine ☕ into clean code
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=hakikyy&theme=darkhub&no-frame=true&no-bg=true&column=6)
-
-</div>
-
----
-
 ## 📫 Connect With Me
 
 <div align="center">
